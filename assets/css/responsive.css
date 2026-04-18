@@ -1,0 +1,100 @@
+@media (max-width:1080px) {
+    
+}
+@media (max-width:991px) {
+    header{
+        padding: 18px 4%;
+    }
+    section{
+        padding: 50px 4%;
+    }
+    .home_text{
+        padding: 0 4%;
+    }
+    .home_text h1{
+        font-size: 3rem;
+    }
+    
+}
+@media (max-width:774px) {
+    header{
+        padding: 12px 4%;
+    }
+    #menu_icon{
+        display: initial;
+        color: var(--bg-color);
+    }
+    header .shadow #menu_icon{
+        color: var(--text-color);
+    }
+    .navbar{
+        position: absolute;
+        top: -570px;
+        left: 0;
+        right: 0;
+        display: flex;
+        flex-direction: column;
+        background: var(--bg-color);
+        row-gap: 1.4rem;
+        padding: 20px;
+        box-shadow: 4px 4px 0 4px;
+        transition: .2s all linear;
+        text-align: center;
+    }
+    .navbar a{
+        width: 100%;
+        color: var(--text-color);
+    }
+    .navbar a:hover{
+        color: var(--main-color);
+        border-right: 1px solid var(--main-color);
+    }
+    .navbar a::after{
+        display: none;
+    }
+    .navbar .active{
+        top: 100%;
+    }
+    .home_text h1{
+        font-size: 2.4rem;
+    }
+    .btn{
+        padding: .6rem 1.2rem;
+    }
+    .movies_container{
+        grid-template-columns: repeat(auto-fit,minmax(200px, auto));
+    }
+    /* #newsletter{
+        text-align: center;
+        align-items: center;
+        padding: 100px 0px;
+    }
+     */
+}
+@media (max-width:472px) {
+    .newsletter form .email{
+        width: auto;
+        
+        
+    }
+    .footer{
+        flex-direction: column;
+        align-items: center;
+        row-gap: 1rem;
+    }
+}
+@media (max-width:370px) {
+    header{
+        padding: 6px 4%;
+    }
+    .home_text h1 {
+        font-size: 1.7rem;
+    }
+    .play{
+        right: 2rem;
+        bottom: 8%;
+    }
+    .play i{
+        padding: 7px;
+    }
+}
